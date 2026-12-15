@@ -1,11 +1,11 @@
 {
-  "tag_name": "0.2.4-es.4",
   "assets": [
     {
-      "digest": "sha256:5A840521B792FB6AFB45EDABF4B448F403AA1A6B0D4689284199976FAEA2C4D6",
-      "browser_download_url": "https://raw.githubusercontent.com/SamRiGra/NetManager/0.2.4-es.4/NetManager-ES.apk",
-      "name": "NetManager-ES.apk"
+      "name": "NetManager-ES.apk",
+      "digest": "sha256:C69ABF7F5D8CE801F5D05FB8D9942FE2159447CA039B337D9F72CBC374358FED",
+      "browser_download_url": "https://raw.githubusercontent.com/SamRiGra/NetManager/0.2.4-es.5/NetManager-ES.apk"
     }
   ],
-  "body": "Centro de actualizaciones, historial de versiones, avisos diarios opcionales y verificación del APK antes de abrir el instalador."
+  "tag_name": "0.2.4-es.5",
+  "body": "Antes de iniciar o programar una prueba de velocidad verás un aviso de consumo de datos móviles, incluso con Wi-Fi. Puedes cancelar. Las pruebas que ya estaban programadas siguen activas."
 }
