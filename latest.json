@@ -1,0 +1,11 @@
+{
+  "tag_name": "0.2.4-es.4",
+  "assets": [
+    {
+      "digest": "sha256:5A840521B792FB6AFB45EDABF4B448F403AA1A6B0D4689284199976FAEA2C4D6",
+      "browser_download_url": "https://raw.githubusercontent.com/SamRiGra/NetManager/0.2.4-es.4/NetManager-ES.apk",
+      "name": "NetManager-ES.apk"
+    }
+  ],
+  "body": "Centro de actualizaciones, historial de versiones, avisos diarios opcionales y verificación del APK antes de abrir el instalador."
+}
